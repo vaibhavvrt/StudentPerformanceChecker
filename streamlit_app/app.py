@@ -3,7 +3,7 @@ import streamlit as st
 import requests
 import re
 
-API_URL = "http://localhost:8000/predict"  # for local. use http://backend:8000/predict in docker
+API_URL = "https://studentperformancechecker.onrender.com"  # for local. use http://backend:8000/predict in docker
 
 st.set_page_config(page_title="Student Performance Analyzer", layout="wide", initial_sidebar_state="collapsed")
 

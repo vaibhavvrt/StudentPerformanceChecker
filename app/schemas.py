@@ -10,7 +10,7 @@ class StudentFeatures(BaseModel):
         ...,
         description="Student ID (3–20 chars). Allowed: letters, numbers, underscore (_), hyphen (-). No spaces."
     )
-
+    
     attendance_pct: float = Field(
         ...,
         ge=0.0,
